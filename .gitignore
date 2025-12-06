@@ -4,4 +4,4 @@ test.sh
 nvim
 
 spell/
-lazy-lock.json
+# lazy-lock.json # removed per https://github.com/ufo2mstar/kickstart.nvim?tab=readme-ov-file#recommended-step
